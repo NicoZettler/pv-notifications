@@ -574,7 +574,8 @@
       "last_seen": "2026-12-17",
       "notified_intro": false,
       "status": {
-        "eveeno": "open"
+        "eveeno": "closed",
+        "web": "closed"
       },
       "title": "BW-CAR DEEP – Was bedeutet der Einsatz von KI für die Wissensgenerierung? Implikationen für die Doktorarbeit 06.05.2027",
       "url": "https://eveeno.com/882346854"
@@ -608,6 +609,21 @@
       },
       "title": "Academic Retreat: Schreiben und ZRM",
       "url": "https://docs.google.com/forms/d/1VNfpJdM0g0Anbrn49Rf3dr0qmd4Ya38ZyL65TEN3NUk/viewform?pli=1&pli=1&edit_requested=true"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSd-fbxnP1ROtaLt54XiDxrWNNNBbTjkHEP8vMv3TffTunekng/viewform": {
+      "dates": [
+        "16.02.2027",
+        "17.02.2027"
+      ],
+      "first_seen": "2026-12-17",
+      "intro": false,
+      "last_seen": "2026-12-17",
+      "notified_intro": false,
+      "status": {
+        "web": "open"
+      },
+      "title": "Retreat Wissenschaftskommunikation für Promovierende Trainerinnen: Dr. Judith Fürth, Lena Albers, Sarah Glaubach",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd-fbxnP1ROtaLt54XiDxrWNNNBbTjkHEP8vMv3TffTunekng/viewform"
     },
     "url:https://nextcloud.hs-furtwangen.de/apps/forms/s/ZMrmHXt48D3eabgyoZMcLp7K": {
       "dates": [
